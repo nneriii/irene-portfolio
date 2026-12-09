@@ -1,16 +1,51 @@
-# React + Vite
+# Irene Felicia — Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Welcome to my personal portfolio repository!
 
-Currently, two official plugins are available:
+I'm a Computer Science student at BINUS University, specializing in Database Technology, with an interest in Data Analytics, Database Management, and Data Visualization.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This portfolio showcases my academic projects, technical skills, development experience, and achievements.
 
-## React Compiler
+## Live Portfolio
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+[Visit My Portfolio](https://irene-portfolio-ebon.vercel.app/)
 
-## Expanding the Oxlint configuration
+## About Me
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+I'm interested in transforming data into meaningful insights and developing data-driven solutions. Through academic projects and practical experience, I have explored data analytics, database design, data processing, and web development.
+
+## Featured Projects
+
+### Data Analytics & Data Engineering
+
+- **Cafe Sales Analysis** — Data cleaning, exploratory data analysis, and sales visualization.
+- **Global Food Waste Analytics** — ETL processes, database modeling, and interactive Power BI dashboards.
+- **Lending Club Loan Risk Analytics** — Big data processing using HDFS and PySpark, with customer clustering analysis.
+
+### Database & Web Development
+
+- **Tourism & Hospitality Database** — Relational database design, normalization, and SQL implementation.
+- **KostFind** — A boarding house platform developed using React, Supabase, and PostgreSQL.
+
+## Technical Skills
+
+- **Programming:** Python, SQL, JavaScript
+- **Databases:** MySQL, PostgreSQL, Supabase
+- **Data Analytics:** Data Cleaning, EDA, Statistical Analysis
+- **Data Visualization:** Power BI, Tableau, Looker Studio
+- **Data Engineering:** Pentaho, Apache Spark, PySpark, HDFS
+- **Tools:** Git, GitHub, Google Colab, Jupyter Notebook
+
+## Experience
+
+- **Junior Data Analyst Intern** — PT Vinix Seven Aurum
+- **Full-Stack & Database Developer** — KostFind, MBKM Universitas Udayana
+
+## Contact
+
+- **LinkedIn:** [Irene Felicia](https://www.linkedin.com/in/irene-felicia-2778a5325/)
+- **Email:** irenefelicia556@gmail.com
+
+---
+
+Thank you for visiting my portfolio!
