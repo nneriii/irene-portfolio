@@ -1,0 +1,568 @@
+
+/* =========================================
+   KOSTFIND — CAFE SALES DESIGN SYSTEM
+========================================= */
+
+.kf-case {
+  --kf-border: rgba(23, 61, 53, 0.13);
+}
+
+/* =========================================
+   HERO LINK
+========================================= */
+
+.kf-case .kf-live-link,
+.kf-case .kf-conclusion-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 30px;
+  padding: 13px 20px;
+  border: 1px solid var(--color-primary);
+  border-radius: 15px;
+  background: var(--color-primary);
+  color: #F8F8F3;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.kf-case .kf-live-link:hover,
+.kf-case .kf-conclusion-link:hover {
+  gap: 17px;
+  background: transparent;
+  color: var(--color-primary);
+}
+
+.kf-case .kf-live-link svg {
+  transition: transform 0.25s ease;
+}
+
+.kf-case .kf-live-link:hover svg {
+  transform: translate(2px, -2px);
+}
+
+/* =========================================
+   CHALLENGE & APPROACH
+========================================= */
+
+.kf-case .kf-challenge-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.kf-case .kf-challenge-grid article {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 270px;
+  padding: 32px;
+  border: 1px solid var(--kf-border);
+  border-radius: var(--radius-medium);
+  background: var(--color-surface);
+}
+
+.kf-case .kf-challenge-grid article > span {
+  color: var(--color-secondary);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+}
+
+.kf-case .kf-challenge-grid h3 {
+  margin: 42px 0 13px;
+  color: var(--color-primary);
+  font-size: 21px;
+  line-height: 1.4;
+}
+
+.kf-case .kf-challenge-grid p {
+  color: var(--color-muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* =========================================
+   KEY FEATURES
+========================================= */
+
+.kf-case .kf-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.kf-case .kf-feature-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 245px;
+  padding: 27px;
+  border: 1px solid var(--kf-border);
+  border-radius: var(--radius-medium);
+  background: white;
+}
+
+.kf-case .kf-feature-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  color: var(--color-secondary);
+}
+
+.kf-case .kf-feature-top span {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.1px;
+}
+
+.kf-case .kf-feature-top svg {
+  flex-shrink: 0;
+}
+
+.kf-case .kf-feature-card h3 {
+  margin: 40px 0 12px;
+  color: var(--color-primary);
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.kf-case .kf-feature-card p {
+  color: var(--color-muted);
+  font-size: 12px;
+  line-height: 1.85;
+}
+
+/* =========================================
+   DATABASE DEVELOPMENT
+========================================= */
+
+.kf-case .kf-database-intro {
+  max-width: 760px;
+  margin: 0 0 35px auto;
+}
+
+.kf-case .kf-database-intro p {
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.kf-case .kf-db-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 0;
+}
+
+.kf-case .kf-db-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 205px;
+  padding: 25px;
+  border: 1px solid var(--kf-border);
+  border-radius: var(--radius-medium);
+  background: white;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.kf-case .kf-db-card:hover {
+  transform: translateY(-3px);
+  border-color: #9caf9f;
+}
+
+.kf-case .kf-db-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--color-secondary);
+}
+
+.kf-case .kf-db-card-top span {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.1px;
+}
+
+.kf-case .kf-db-card h3 {
+  margin: 35px 0 10px;
+  color: var(--color-primary);
+  font-size: 17px;
+  overflow-wrap: anywhere;
+}
+
+.kf-case .kf-db-card p {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.kf-case .kf-database-image {
+  margin-top: 35px;
+  padding: 18px;
+  border: 1px solid var(--kf-border);
+  border-radius: var(--radius-medium);
+  background: white;
+}
+
+.kf-case .kf-database-image a {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border-radius: var(--radius-small);
+  background: #f5f5ef;
+}
+
+.kf-case .kf-database-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.kf-case .kf-database-image a > span,
+.kf-case .kf-screenshot-image > span {
+  position: absolute;
+  right: 13px;
+  bottom: 13px;
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border-radius: 50%;
+  color: white;
+  background: var(--color-primary);
+}
+
+.kf-case .kf-database-image > p {
+  margin: 14px 3px 2px;
+  color: var(--color-muted);
+  font-size: 11px;
+}
+
+/* =========================================
+   USER EXPERIENCE SHOWCASE
+========================================= */
+
+.kf-case .kf-interface-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.kf-case .kf-interface-card {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid var(--kf-border);
+  border-radius: var(--radius-medium);
+  background: white;
+}
+
+.kf-case .kf-interface-card .case-dashboard-image {
+  background: #f5f5ef;
+}
+
+.kf-case .kf-interface-card .case-dashboard-image img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.kf-case .kf-interface-card .case-dashboard-info {
+  padding: 25px 5px 5px;
+}
+
+.kf-case .kf-interface-card .case-dashboard-info p {
+  max-width: 750px;
+}
+
+.kf-case .kf-screenshot-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+  margin: 80px 0 35px;
+  padding-top: 55px;
+  border-top: 1px solid var(--kf-border);
+}
+
+.kf-case .kf-screenshot-heading h3 {
+  margin: 0;
+  color: var(--color-primary);
+  font-size: clamp(42px, 5.5vw, 70px);
+  line-height: 1.08;
+  letter-spacing: -3px;
+}
+
+.kf-case .kf-screenshot-heading h3 em {
+  color: var(--color-secondary);
+  font-family: var(--font-display);
+  font-weight: 400;
+}
+
+.kf-case .kf-screenshot-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.kf-case .kf-screenshot-card {
+  min-width: 0;
+  padding: 17px;
+  border: 1px solid var(--kf-border);
+  border-radius: var(--radius-medium);
+  background: white;
+}
+
+.kf-case .kf-screenshot-image {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 220px;
+  overflow: hidden;
+  border-radius: var(--radius-small);
+  background: #f5f5ef;
+}
+
+.kf-case .kf-screenshot-image img {
+  display: block;
+  width: 100%;
+  height: 290px;
+  object-fit: contain;
+}
+
+.kf-case .kf-screenshot-card .python-showcase-info {
+  padding: 20px 3px 5px;
+}
+
+.kf-case .kf-screenshot-card .python-showcase-info h4 {
+  color: var(--color-primary);
+  font-size: 17px;
+}
+
+.kf-case .kf-screenshot-card .python-showcase-info p {
+  color: var(--color-muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   DEVELOPMENT PROCESS
+========================================= */
+
+.kf-case .kf-process-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+/* =========================================
+   MY CONTRIBUTION
+========================================= */
+
+.kf-case .kf-contribution-content {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 65px;
+  align-items: start;
+}
+
+.kf-case .kf-contribution-copy p {
+  margin-bottom: 18px;
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.kf-case .kf-contribution-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 25px;
+  border-top: 1px solid var(--kf-border);
+}
+
+.kf-case .kf-contribution-list span {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--kf-border);
+  color: var(--color-primary);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.kf-case .kf-contribution-list svg {
+  flex-shrink: 0;
+  color: var(--color-secondary);
+}
+
+/* =========================================
+   TECHNOLOGY STACK
+========================================= */
+
+.kf-case .kf-technology-tags {
+  gap: 12px;
+  margin-top: 0;
+}
+
+.kf-case .kf-technology-tags span {
+  padding: 11px 17px;
+  font-size: 12px;
+}
+
+/* =========================================
+   CONCLUSION
+========================================= */
+
+.kf-case .kf-conclusion-link {
+  margin-top: 12px;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .kf-case .kf-feature-grid,
+  .kf-case .kf-db-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .kf-case .kf-process-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .kf-case .kf-contribution-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .kf-case .kf-challenge-grid,
+  .kf-case .kf-feature-grid,
+  .kf-case .kf-db-grid,
+  .kf-case .kf-screenshot-grid,
+  .kf-case .kf-process-grid,
+  .kf-case .kf-contribution-list {
+    grid-template-columns: 1fr;
+  }
+
+  .kf-case .kf-challenge-grid article {
+    min-height: auto;
+    padding: 25px;
+  }
+
+  .kf-case .kf-challenge-grid h3 {
+    margin-top: 28px;
+    font-size: 18px;
+  }
+
+  .kf-case .kf-feature-card {
+    min-height: auto;
+    padding: 23px;
+  }
+
+  .kf-case .kf-feature-card h3 {
+    margin-top: 28px;
+  }
+
+  .kf-case .kf-db-card {
+    min-height: auto;
+  }
+
+  .kf-case .kf-db-card h3 {
+    margin-top: 25px;
+  }
+
+  .kf-case .kf-interface-card {
+    padding: 12px;
+  }
+
+  .kf-case .kf-screenshot-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 55px;
+    padding-top: 40px;
+  }
+
+  .kf-case .kf-screenshot-image img {
+    height: auto;
+    max-height: 280px;
+  }
+
+  .kf-case .kf-contribution-list {
+    gap: 0;
+  }
+
+  .kf-case .kf-technology-tags span {
+    font-size: 11px;
+  }
+}
+
+/* =========================================
+   KOSTFIND — ALTERNATING SECTION BACKGROUNDS
+========================================= */
+
+/* 01 — Hero */
+.kf-case > .case-hero {
+  background: #F8F8F3 !important;
+}
+
+/* 02 — Project Overview */
+.kf-case > .case-overview:not(.kf-features-section):not(.kf-technology-section) {
+  background: #E9E8DC !important;
+}
+
+/* 03 — Challenge & Approach */
+.kf-case > .case-process-section {
+  background: #F8F8F3 !important;
+}
+
+/* 04 — Key Features */
+.kf-case > .kf-features-section {
+  background: #E9E8DC !important;
+}
+
+/* 05 — Database Development */
+.kf-case > .kf-database-section {
+  background: #F8F8F3 !important;
+}
+
+/* 06 — User Experience */
+.kf-case > .case-dashboard-section {
+  background: #E9E8DC !important;
+}
+
+/* 07 — Development Process */
+.kf-case > .case-implications {
+  background: #F8F8F3 !important;
+}
+
+/* 08 — My Contribution */
+.kf-case > .case-findings-section {
+  background: #E9E8DC !important;
+}
+
+/* 09 — Technology Stack */
+.kf-case > .kf-technology-section {
+  background: #F8F8F3 !important;
+}
+
+/* 10 — Project Outcome */
+.kf-case > .case-conclusion-section {
+  background: #E9E8DC !important;
+}

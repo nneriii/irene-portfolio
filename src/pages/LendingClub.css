@@ -1,0 +1,866 @@
+
+/* =========================================
+   LENDING CLUB — CASE STUDY DESIGN
+   Consistent with Cafe Sales & Food Waste
+========================================= */
+
+.lc-case {
+  min-height: 100vh;
+  background: #F8F8F3;
+  color: #173D35;
+}
+
+/* =========================================
+   SHARED SECTION LAYOUT
+========================================= */
+
+.lc-case .lc-hero,
+.lc-case .lc-overview,
+.lc-case .lc-process,
+.lc-case .lc-technical,
+.lc-case .lc-machine,
+.lc-case .lc-dashboard,
+.lc-case .lc-findings,
+.lc-case .lc-conclusion {
+  padding: 85px 7%;
+}
+
+/* Alternating backgrounds */
+
+.lc-case .lc-hero,
+.lc-case .lc-process,
+.lc-case .lc-machine,
+.lc-case .lc-findings {
+  background: #F8F8F3;
+}
+
+.lc-case .lc-overview,
+.lc-case .lc-technical,
+.lc-case .lc-dashboard,
+.lc-case .lc-conclusion {
+  background: #E9E8DC;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.lc-case .lc-hero {
+  padding-top: 45px;
+}
+
+.lc-case .lc-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 85px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #426257;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.lc-case .lc-eyebrow,
+.lc-case .lc-section-label,
+.lc-case .lc-project-meta > div > span {
+  color: #789487;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.lc-case .lc-hero-content {
+  max-width: 900px;
+}
+
+.lc-case .lc-hero h1 {
+  margin: 25px 0;
+  font-size: clamp(65px, 9vw, 115px);
+  line-height: 0.95;
+  letter-spacing: -6px;
+}
+
+.lc-case .lc-hero h1 em,
+.lc-case .lc-overview h2 em,
+.lc-case .lc-section-heading h2 em,
+.lc-case .lc-machine h2 em,
+.lc-case .lc-findings h2 em,
+.lc-case .lc-conclusion h2 em {
+  color: #789487;
+  font-family: "Playfair Display", serif;
+  font-weight: 400;
+}
+
+.lc-case .lc-hero-content > p {
+  max-width: 600px;
+  color: #68766E;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.lc-case .lc-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 28px;
+}
+
+.lc-case .lc-tags span {
+  padding: 9px 15px;
+  border-radius: 30px;
+  background: #E9EEE7;
+  color: #426257;
+  font-size: 11px;
+}
+
+/* Hero metadata */
+
+.lc-case .lc-project-meta {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 30px;
+  margin-top: 100px;
+  padding: 25px 0;
+  border-top: 1px solid #DCE1D8;
+}
+
+.lc-case .lc-project-meta > div {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+
+.lc-case .lc-project-meta strong {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+/* =========================================
+   SECTION LABELS & HEADINGS
+========================================= */
+
+.lc-case .lc-section-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #CBD0C3;
+}
+
+.lc-case .lc-overview h2,
+.lc-case .lc-section-heading h2,
+.lc-case .lc-machine h2,
+.lc-case .lc-findings h2,
+.lc-case .lc-conclusion h2 {
+  font-size: clamp(42px, 5.5vw, 70px);
+  line-height: 1.08;
+  letter-spacing: -3px;
+}
+
+/* =========================================
+   PROJECT OVERVIEW
+========================================= */
+
+.lc-case .lc-overview-grid,
+.lc-case .lc-conclusion-grid {
+  display: grid;
+  grid-template-columns: 1fr 0.8fr;
+  gap: 10%;
+  align-items: center;
+  padding: 85px 0;
+}
+
+.lc-case .lc-overview-grid > div p,
+.lc-case .lc-conclusion-grid > div p {
+  margin-bottom: 20px;
+  color: #64766C;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.lc-case .lc-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  padding-top: 30px;
+  border-top: 1px solid #CBD0C3;
+}
+
+.lc-case .lc-stat-grid article {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.lc-case .lc-stat-grid strong {
+  font-size: clamp(28px, 3.5vw, 44px);
+  letter-spacing: -2px;
+}
+
+.lc-case .lc-stat-grid span {
+  color: #718078;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* =========================================
+   SECTION HEADINGS
+========================================= */
+
+.lc-case .lc-section-heading {
+  display: grid;
+  grid-template-columns: 1.1fr 0.7fr;
+  align-items: end;
+  gap: 40px;
+  margin: 65px 0 45px;
+}
+
+.lc-case .lc-section-heading h2 {
+  margin: 0;
+}
+
+.lc-case .lc-section-heading > p {
+  max-width: 440px;
+  margin: 0 0 8px auto;
+  color: #68766E;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* =========================================
+   DATA PROCESSING
+========================================= */
+
+.lc-case .lc-process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.lc-case .lc-process-grid article {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 235px;
+  padding: 28px;
+  border: 1px solid #E0E4DC;
+  border-radius: 16px;
+  background: #FFFFFF;
+}
+
+.lc-case .lc-process-grid article > span {
+  color: #789487;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.lc-case .lc-process-grid h3 {
+  margin: 40px 0 14px;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.lc-case .lc-process-grid p {
+  color: #718078;
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+.lc-case .lc-process-note {
+  display: grid;
+  grid-template-columns: 0.35fr 1fr;
+  gap: 35px;
+  margin-top: 22px;
+  padding: 28px 32px;
+  border: 1px solid #DCE1D8;
+  border-radius: 14px;
+  background: #E9E8DC;
+}
+
+.lc-case .lc-process-note > span {
+  color: #789487;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.lc-case .lc-process-note p {
+  margin: 0;
+  color: #64766C;
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+/* =========================================
+   PYSPARK NOTEBOOK SHOWCASE
+========================================= */
+
+.lc-case .lc-technical .lc-section-heading {
+  margin-bottom: 45px;
+}
+
+.lc-case .lc-notebook-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.lc-case .lc-notebook-card {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid #D0D8CD;
+  border-radius: 17px;
+  background: #F8F8F3;
+}
+
+.lc-case .lc-notebook-top,
+.lc-case .lc-dashboard-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 15px;
+  color: #789487;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+}
+
+.lc-case .lc-notebook-card > img {
+  display: block;
+  width: 100%;
+  max-height: 600px;
+  height: auto;
+  object-fit: contain;
+  object-position: top;
+  border-radius: 9px;
+  background: #F1F2ED;
+}
+
+.lc-case .lc-notebook-caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding: 22px 5px 5px;
+}
+
+.lc-case .lc-notebook-caption > div {
+  min-width: 0;
+}
+
+.lc-case .lc-notebook-caption h3 {
+  margin-bottom: 9px;
+  font-size: 19px;
+}
+
+.lc-case .lc-notebook-caption p {
+  max-width: 750px;
+  margin: 0;
+  color: #718078;
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+/* =========================================
+   MACHINE LEARNING
+========================================= */
+
+.lc-case .lc-machine-intro {
+  padding: 75px 0 55px;
+}
+
+.lc-case .lc-model-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.lc-case .lc-model-grid article {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 260px;
+  padding: 28px;
+  border: 1px solid #E0E4DC;
+  border-radius: 16px;
+  background: #FFFFFF;
+}
+
+.lc-case .lc-model-grid article > span {
+  color: #789487;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.lc-case .lc-model-grid h3 {
+  margin: 35px 0 16px;
+  font-size: 19px;
+}
+
+.lc-case .lc-model-grid strong {
+  display: block;
+  margin-bottom: 15px;
+  font-size: 30px;
+  letter-spacing: -1px;
+}
+
+.lc-case .lc-model-grid p {
+  margin: 0;
+  color: #718078;
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+/* =========================================
+   CLUSTERING RESULT
+========================================= */
+
+.lc-case .lc-cluster-result {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr 0.55fr;
+  align-items: center;
+  gap: 35px;
+  margin-top: 25px;
+  padding: 30px;
+  border-radius: 16px;
+  background: #173D35;
+  color: #FFFFFF;
+}
+
+.lc-case .lc-cluster-heading > span,
+.lc-case .lc-silhouette > span {
+  color: #A9C7B5;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.lc-case .lc-cluster-heading h3 {
+  margin: 14px 0 10px;
+  font-size: 22px;
+}
+
+.lc-case .lc-cluster-heading p {
+  margin: 0;
+  color: #D3DFD4;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.lc-case .lc-cluster-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.lc-case .lc-cluster-row > div:first-child {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 9px;
+  font-size: 12px;
+}
+
+.lc-case .lc-cluster-row > div:first-child span {
+  color: #C3D4C9;
+}
+
+.lc-case .lc-bar-track {
+  height: 7px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #426257;
+}
+
+.lc-case .lc-bar-track span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: #B4CBBB;
+}
+
+.lc-case .lc-silhouette {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-left: 25px;
+  border-left: 1px solid #426257;
+}
+
+.lc-case .lc-silhouette strong {
+  font-size: 42px;
+  letter-spacing: -2px;
+}
+
+/* =========================================
+   POWER BI DASHBOARD
+========================================= */
+
+.lc-case .lc-dashboard .lc-section-heading {
+  margin-bottom: 45px;
+}
+
+.lc-case .lc-dashboard-card {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid #D0D8CD;
+  border-radius: 17px;
+  background: #F8F8F3;
+}
+
+.lc-case .lc-dashboard-card > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 9px;
+}
+
+.lc-case .lc-dashboard-caption {
+  padding: 23px 5px 5px;
+}
+
+.lc-case .lc-dashboard-caption h3 {
+  margin-bottom: 9px;
+  font-size: 21px;
+}
+
+.lc-case .lc-dashboard-caption p {
+  max-width: 750px;
+  margin: 0;
+  color: #718078;
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+/* =========================================
+   KEY FINDINGS
+========================================= */
+
+.lc-case .lc-findings h2 {
+  margin: 65px 0 45px;
+}
+
+.lc-case .lc-findings-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.lc-case .lc-findings-grid article {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 250px;
+  padding: 28px;
+  border: 1px solid #E0E4DC;
+  border-radius: 16px;
+  background: #FFFFFF;
+}
+
+.lc-case .lc-findings-grid article > span {
+  color: #789487;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.lc-case .lc-findings-grid h3 {
+  margin: 30px 0 13px;
+  font-size: 19px;
+  line-height: 1.4;
+}
+
+.lc-case .lc-findings-grid p {
+  margin: 0;
+  color: #718078;
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+/* =========================================
+   CONCLUSION
+========================================= */
+
+.lc-case .lc-conclusion-grid {
+  padding: 85px 0;
+}
+
+.lc-case .lc-conclusion-grid > div p {
+  margin-bottom: 20px;
+}
+
+.lc-case .lc-conclusion-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding-top: 25px;
+  border-top: 1px solid #CBD0C3;
+  color: #789487;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.3px;
+}
+
+/* =========================================
+   RESPONSIVE — TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .lc-case .lc-overview-grid,
+  .lc-case .lc-conclusion-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .lc-case .lc-process-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lc-case .lc-section-heading {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .lc-case .lc-section-heading > p {
+    margin: 0;
+  }
+
+  .lc-case .lc-model-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lc-case .lc-cluster-result {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .lc-case .lc-silhouette {
+    grid-column: 1 / -1;
+    padding: 20px 0 0;
+    border-top: 1px solid #426257;
+    border-left: 0;
+  }
+}
+
+/* =========================================
+   RESPONSIVE — MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .lc-case .lc-hero,
+  .lc-case .lc-overview,
+  .lc-case .lc-process,
+  .lc-case .lc-technical,
+  .lc-case .lc-machine,
+  .lc-case .lc-dashboard,
+  .lc-case .lc-findings,
+  .lc-case .lc-conclusion {
+    padding: 65px 6%;
+  }
+
+  .lc-case .lc-hero {
+    padding-top: 35px;
+  }
+
+  .lc-case .lc-back {
+    margin-bottom: 65px;
+  }
+
+  .lc-case .lc-hero h1 {
+    font-size: 58px;
+    letter-spacing: -3px;
+  }
+
+  .lc-case .lc-project-meta {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 18px;
+    margin-top: 65px;
+    padding-top: 22px;
+  }
+
+  .lc-case .lc-project-meta strong {
+    font-size: 13px;
+  }
+
+  .lc-case .lc-section-label {
+    gap: 10px;
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .lc-case .lc-overview h2,
+  .lc-case .lc-section-heading h2,
+  .lc-case .lc-machine h2,
+  .lc-case .lc-findings h2,
+  .lc-case .lc-conclusion h2 {
+    font-size: 43px;
+    letter-spacing: -2px;
+  }
+
+  .lc-case .lc-overview-grid,
+  .lc-case .lc-conclusion-grid {
+    padding: 55px 0;
+  }
+
+  .lc-case .lc-stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 15px;
+  }
+
+  .lc-case .lc-stat-grid strong {
+    font-size: 29px;
+  }
+
+  .lc-case .lc-section-heading {
+    margin: 50px 0 30px;
+  }
+
+  .lc-case .lc-section-heading > p {
+    margin-top: 20px;
+  }
+
+  .lc-case .lc-process-grid,
+  .lc-case .lc-findings-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lc-case .lc-process-grid article {
+    min-height: 220px;
+  }
+
+  .lc-case .lc-process-grid h3 {
+    margin-top: 32px;
+  }
+
+  .lc-case .lc-process-note {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 24px;
+  }
+
+  .lc-case .lc-notebook-card,
+  .lc-case .lc-dashboard-card {
+    padding: 12px;
+  }
+
+  .lc-case .lc-notebook-top,
+  .lc-case .lc-dashboard-top {
+    font-size: 8px;
+  }
+
+  .lc-case .lc-notebook-caption {
+    gap: 12px;
+    padding-top: 18px;
+  }
+
+  .lc-case .lc-notebook-caption h3,
+  .lc-case .lc-dashboard-caption h3 {
+    font-size: 17px;
+  }
+
+  .lc-case .lc-cluster-result {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding: 23px;
+  }
+
+  .lc-case .lc-silhouette {
+    grid-column: auto;
+    padding: 20px 0 0;
+  }
+
+  .lc-case .lc-findings-grid article {
+    min-height: auto;
+  }
+
+  .lc-case .lc-conclusion-bottom {
+    flex-direction: column;
+    gap: 12px;
+    font-size: 8px;
+  }
+}
+
+.lc-case .lc-notebook-image {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border-radius: 9px;
+  background: #F1F2ED;
+}
+
+.lc-case .lc-notebook-image img {
+  display: block;
+  width: 100%;
+  max-height: 600px;
+  height: auto;
+  object-fit: contain;
+  object-position: top;
+  transition: transform 0.3s ease;
+}
+
+.lc-case .lc-notebook-image:hover img {
+  transform: scale(1.01);
+}
+
+/* =========================================
+   EXTERNAL IMAGE LINKS
+   Consistent with Cafe Sales
+========================================= */
+
+.lc-case .lc-notebook-image,
+.lc-case .lc-dashboard-image {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border-radius: 9px;
+  background: #F1F2ED;
+}
+
+.lc-case .lc-notebook-image img,
+.lc-case .lc-dashboard-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.lc-case .lc-notebook-image:hover img,
+.lc-case .lc-dashboard-image:hover img {
+  transform: scale(1.01);
+}
+
+.lc-case .lc-open-icon {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #173D35;
+  color: #FFFFFF;
+  opacity: 0;
+  transform: translateY(5px);
+  transition: all 0.25s ease;
+}
+
+.lc-case .lc-notebook-image:hover .lc-open-icon,
+.lc-case .lc-dashboard-image:hover .lc-open-icon {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (hover: none) {
+  .lc-case .lc-open-icon {
+    opacity: 1;
+    transform: none;
+  }
+}

@@ -1,0 +1,233 @@
+
+.contact-section {
+  background: var(--color-primary);
+  color: var(--color-surface);
+  padding: 35px var(--page-padding) 25px;
+}
+
+.contact-label {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(248, 248, 243, 0.25);
+  color: var(--color-secondary);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+}
+
+.contact-content {
+  padding: 90px 0 75px;
+}
+
+/* Heading */
+
+.contact-heading {
+  display: grid;
+  grid-template-columns: 1.2fr 0.65fr;
+  align-items: end;
+  gap: 75px;
+  margin-bottom: 75px;
+}
+
+.contact-eyebrow {
+  display: block;
+  margin-bottom: 24px;
+  color: var(--color-secondary);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+}
+
+.contact-heading h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(42px, 5.5vw, 70px);
+  line-height: 1.08;
+  letter-spacing: -2px;
+  color: var(--color-surface);
+}
+
+.contact-heading h2 em {
+  color: var(--color-secondary);
+  font-weight: 400;
+}
+
+.contact-heading > p {
+  max-width: 390px;
+  margin: 0 0 7px;
+  color: rgba(248, 248, 243, 0.72);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* Email */
+
+.contact-email-block {
+  padding: 25px 0 30px;
+  border-top: 1px solid rgba(248, 248, 243, 0.25);
+  border-bottom: 1px solid rgba(248, 248, 243, 0.25);
+}
+
+.contact-info-label {
+  display: block;
+  margin-bottom: 18px;
+  color: var(--color-secondary);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+}
+
+.contact-email {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  max-width: 100%;
+  color: var(--color-surface);
+  font-family: var(--font-display);
+  font-size: clamp(22px, 3vw, 36px);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  transition: color 0.25s ease;
+}
+
+.contact-email:hover {
+  color: var(--color-secondary);
+}
+
+/* Links and CV */
+
+.contact-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  margin-top: 32px;
+}
+
+.contact-socials {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.contact-social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.contact-social-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-surface);
+  font-size: 13px;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.contact-social-links a:hover {
+  color: var(--color-secondary);
+}
+
+.contact-cv {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 20px;
+  border: 1px solid var(--color-surface);
+  border-radius: 5px;
+  background: var(--color-surface);
+  color: var(--color-primary);
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.contact-cv:hover {
+  background: transparent;
+  color: var(--color-surface);
+}
+
+/* Footer */
+
+.contact-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(248, 248, 243, 0.25);
+  color: rgba(248, 248, 243, 0.6);
+  font-size: 10px;
+  letter-spacing: 1.2px;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .contact-heading {
+    grid-template-columns: 1fr 0.7fr;
+    gap: 35px;
+  }
+
+  .contact-heading h2 {
+    font-size: clamp(38px, 5.5vw, 55px);
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .contact-content {
+    padding: 65px 0 55px;
+  }
+
+  .contact-heading {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    margin-bottom: 50px;
+  }
+
+  .contact-heading h2 {
+    font-size: clamp(38px, 9vw, 56px);
+    letter-spacing: -1.5px;
+  }
+
+  .contact-heading > p {
+    max-width: 500px;
+  }
+
+  .contact-email {
+    font-size: clamp(20px, 5vw, 30px);
+  }
+
+  .contact-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .contact-footer {
+    flex-direction: row;
+    font-size: 9px;
+  }
+}
+
+@media (max-width: 400px) {
+  .contact-label {
+    font-size: 8px;
+  }
+
+  .contact-email {
+    gap: 8px;
+    font-size: 19px;
+  }
+
+  .contact-footer {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

@@ -1,0 +1,847 @@
+
+/* =========================================
+   FOOD WASTE — CASE STUDY DESIGN
+   Consistent with Cafe Sales
+========================================= */
+
+.foodwaste-case {
+  min-height: 100vh;
+  background: #F8F8F3;
+  color: #173D35;
+}
+
+/* =========================================
+   SHARED SECTION LAYOUT
+========================================= */
+
+.foodwaste-case .fw-hero,
+.foodwaste-case .fw-overview,
+.foodwaste-case .fw-process,
+.foodwaste-case .fw-database,
+.foodwaste-case .fw-dashboards,
+.foodwaste-case .fw-findings,
+.foodwaste-case .fw-conclusion {
+  padding: 85px 7%;
+}
+
+/* Alternating backgrounds */
+
+.foodwaste-case .fw-hero,
+.foodwaste-case .fw-process,
+.foodwaste-case .fw-dashboards,
+.foodwaste-case .fw-conclusion {
+  background: #F8F8F3;
+}
+
+.foodwaste-case .fw-overview,
+.foodwaste-case .fw-database,
+.foodwaste-case .fw-findings {
+  background: #E9E8DC;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.foodwaste-case .fw-hero {
+  padding-top: 45px;
+}
+
+.foodwaste-case .fw-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 85px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #426257;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.foodwaste-case .fw-eyebrow,
+.foodwaste-case .fw-section-label,
+.foodwaste-case .fw-meta-item > span {
+  color: #789487;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.foodwaste-case .fw-hero-content {
+  max-width: 900px;
+}
+
+.foodwaste-case .fw-hero h1 {
+  margin: 25px 0;
+  font-size: clamp(65px, 9vw, 115px);
+  line-height: 0.95;
+  letter-spacing: -6px;
+}
+
+.foodwaste-case .fw-hero h1 em,
+.foodwaste-case .fw-overview h2 em,
+.foodwaste-case .fw-section-heading h2 em,
+.foodwaste-case .fw-database h2 em,
+.foodwaste-case .fw-findings h2 em,
+.foodwaste-case .fw-conclusion h2 em,
+.foodwaste-case .fw-subsection-heading h3 em {
+  color: #789487;
+  font-family: "Playfair Display", serif;
+  font-weight: 400;
+}
+
+.foodwaste-case .fw-hero-content > p {
+  max-width: 600px;
+  color: #68766E;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.foodwaste-case .fw-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 28px;
+}
+
+.foodwaste-case .fw-tags span {
+  padding: 9px 15px;
+  border-radius: 30px;
+  background: #E9EEE7;
+  color: #426257;
+  font-size: 11px;
+}
+
+.foodwaste-case .fw-project-meta {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 100px;
+  padding-top: 25px;
+  border-top: 1px solid #DCE1D8;
+}
+
+.foodwaste-case .fw-meta-item {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+
+.foodwaste-case .fw-meta-item strong {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+/* =========================================
+   SECTION LABELS & HEADINGS
+========================================= */
+
+.foodwaste-case .fw-section-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #CBD0C3;
+}
+
+.foodwaste-case .fw-overview h2,
+.foodwaste-case .fw-section-heading h2,
+.foodwaste-case .fw-database h2,
+.foodwaste-case .fw-findings h2,
+.foodwaste-case .fw-conclusion h2 {
+  font-size: clamp(42px, 5.5vw, 70px);
+  line-height: 1.08;
+  letter-spacing: -3px;
+}
+
+/* =========================================
+   PROJECT OVERVIEW
+========================================= */
+
+.foodwaste-case .fw-overview-grid,
+.foodwaste-case .fw-database-grid,
+.foodwaste-case .fw-conclusion-grid {
+  display: grid;
+  grid-template-columns: 1fr 0.8fr;
+  gap: 10%;
+  align-items: center;
+  padding: 85px 0;
+}
+
+.foodwaste-case .fw-overview-text p,
+.foodwaste-case .fw-database-text p,
+.foodwaste-case .fw-conclusion-grid > div p {
+  margin-bottom: 20px;
+  color: #64766C;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.foodwaste-case .fw-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  padding-top: 30px;
+  border-top: 1px solid #CBD0C3;
+}
+
+.foodwaste-case .fw-stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.foodwaste-case .fw-stats strong {
+  font-size: clamp(25px, 3.5vw, 43px);
+  letter-spacing: -2px;
+}
+
+.foodwaste-case .fw-stats span {
+  color: #718078;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.foodwaste-case .fw-stats-note {
+  margin-top: 20px;
+  color: #789487;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   ETL PROCESS
+========================================= */
+
+.foodwaste-case .fw-section-heading {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: end;
+  gap: 40px;
+  margin: 65px 0 45px;
+}
+
+.foodwaste-case .fw-section-heading > p {
+  max-width: 390px;
+  margin: 0 0 8px auto;
+  color: #68766E;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.foodwaste-case .fw-process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.foodwaste-case .fw-process-grid article {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 255px;
+  padding: 28px;
+  border: 1px solid #E0E4DC;
+  border-radius: 16px;
+  background: #FFFFFF;
+}
+
+.foodwaste-case .fw-step-number {
+  color: #789487;
+  font-size: 11px;
+}
+
+.foodwaste-case .fw-process-grid h3 {
+  margin: 40px 0 14px;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.foodwaste-case .fw-process-grid p {
+  color: #718078;
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+.foodwaste-case .fw-process-note {
+  display: grid;
+  grid-template-columns: 0.35fr 1fr;
+  gap: 35px;
+  margin-top: 22px;
+  padding: 28px 32px;
+  border: 1px solid #DCE1D8;
+  border-radius: 14px;
+  background: #E9E8DC;
+}
+
+.foodwaste-case .fw-process-note span {
+  color: #789487;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.foodwaste-case .fw-process-note p {
+  color: #64766C;
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+/* =========================================
+   PENTAHO IMPLEMENTATION
+========================================= */
+
+.foodwaste-case .fw-technical-showcase {
+  margin-top: 85px;
+  padding-top: 65px;
+  border-top: 1px solid #DCE1D8;
+}
+
+.foodwaste-case .fw-subsection-heading {
+  max-width: 650px;
+  margin-bottom: 40px;
+}
+
+.foodwaste-case .fw-subsection-heading h3 {
+  margin: 18px 0 12px;
+  font-size: clamp(38px, 4.5vw, 58px);
+  line-height: 1.1;
+  letter-spacing: -2px;
+}
+
+.foodwaste-case .fw-subsection-heading > p {
+  max-width: 500px;
+  color: #68766E;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.foodwaste-case .fw-image-showcase-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.foodwaste-case .fw-image-showcase {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid #E0E4DC;
+  border-radius: 17px;
+  background: #FFFFFF;
+}
+
+.foodwaste-case .fw-showcase-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 15px;
+  color: #789487;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+}
+
+.foodwaste-case .fw-showcase-image {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border-radius: 9px;
+  background: #F1F2ED;
+}
+
+.foodwaste-case .fw-showcase-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 0.35s ease;
+}
+
+.foodwaste-case .fw-showcase-image:hover img {
+  transform: scale(1.01);
+}
+
+.foodwaste-case .fw-showcase-caption {
+  padding: 22px 5px 5px;
+}
+
+.foodwaste-case .fw-showcase-caption h3 {
+  margin-bottom: 9px;
+  font-size: 19px;
+}
+
+.foodwaste-case .fw-showcase-caption p {
+  max-width: 720px;
+  color: #718078;
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+/* =========================================
+   DATABASE DESIGN
+========================================= */
+
+.foodwaste-case .fw-database-grid {
+  padding-bottom: 55px;
+}
+
+.foodwaste-case .fw-database h2 {
+  margin-top: 20px;
+}
+
+/* Star schema image */
+
+.foodwaste-case .fw-schema-image-wrap {
+  overflow: hidden;
+  padding: 20px;
+  border: 1px solid #CBD0C3;
+  border-radius: 18px;
+  background: #F8F8F3;
+}
+
+.foodwaste-case .fw-schema-image {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #FFFFFF;
+}
+
+.foodwaste-case .fw-schema-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.foodwaste-case .fw-schema-image-caption {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 24px 5px 8px;
+}
+
+.foodwaste-case .fw-schema-image-caption > div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.foodwaste-case .fw-schema-image-caption > div > span {
+  color: #789487;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+}
+
+.foodwaste-case .fw-schema-image-caption h3 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.foodwaste-case .fw-schema-image-caption > p {
+  max-width: 720px;
+  margin: 0;
+  color: #718078;
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+/* Fact and dimension cards */
+
+.foodwaste-case .fw-schema-summary {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.foodwaste-case .fw-schema-summary article {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 165px;
+  padding: 28px;
+  border: 1px solid #D0D8CD;
+  border-radius: 14px;
+  background: #F8F8F3;
+}
+
+.foodwaste-case .fw-schema-summary article > span {
+  color: #789487;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.foodwaste-case .fw-schema-summary h3 {
+  margin: 15px 0 10px;
+  font-size: 18px;
+}
+
+.foodwaste-case .fw-schema-summary p {
+  color: #718078;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   POWER BI DASHBOARDS
+========================================= */
+
+.foodwaste-case .fw-dashboards .fw-section-heading {
+  margin: 65px 0 45px;
+}
+
+.foodwaste-case .fw-dashboard-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.foodwaste-case .fw-dashboard-card {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid #E0E4DC;
+  border-radius: 18px;
+  background: #FFFFFF;
+}
+
+.foodwaste-case .fw-dashboard-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 15px;
+  color: #789487;
+  font-size: 10px;
+  letter-spacing: 1.2px;
+}
+
+.foodwaste-case .fw-dashboard-image {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border-radius: 9px;
+  background: #F1F2ED;
+}
+
+.foodwaste-case .fw-dashboard-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 0.4s ease;
+}
+
+.foodwaste-case .fw-dashboard-image:hover img {
+  transform: scale(1.015);
+}
+
+.foodwaste-case .fw-image-open {
+  position: absolute;
+  right: 15px;
+  bottom: 15px;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #173D35;
+  color: #FFFFFF;
+}
+
+.foodwaste-case .fw-dashboard-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 25px 5px 5px;
+}
+
+.foodwaste-case .fw-dashboard-info > div {
+  min-width: 0;
+}
+
+.foodwaste-case .fw-dashboard-info h3 {
+  margin-bottom: 10px;
+  font-size: 21px;
+}
+
+.foodwaste-case .fw-dashboard-info p {
+  max-width: 650px;
+  color: #718078;
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+.foodwaste-case .fw-dashboard-info > svg {
+  flex-shrink: 0;
+  color: #789487;
+}
+
+/* =========================================
+   KEY FINDINGS
+========================================= */
+
+.foodwaste-case .fw-findings h2 {
+  margin: 65px 0 45px;
+}
+
+.foodwaste-case .fw-findings-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.foodwaste-case .fw-findings-grid article {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 260px;
+  padding: 28px;
+  border: 1px solid #D0D8CD;
+  border-radius: 16px;
+  background: #F8F8F3;
+}
+
+.foodwaste-case .fw-findings-grid article > span {
+  color: #789487;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.foodwaste-case .fw-findings-grid h3 {
+  margin: 35px 0 15px;
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+.foodwaste-case .fw-findings-grid p {
+  color: #718078;
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+/* =========================================
+   CONCLUSION
+========================================= */
+
+.foodwaste-case .fw-conclusion-grid {
+  padding: 85px 0;
+}
+
+.foodwaste-case .fw-conclusion-grid > div p {
+  margin-bottom: 20px;
+}
+
+.foodwaste-case .fw-conclusion-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding-top: 25px;
+  border-top: 1px solid #DCE1D8;
+  color: #789487;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.3px;
+}
+
+/* =========================================
+   RESPONSIVE — TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .foodwaste-case .fw-overview-grid,
+  .foodwaste-case .fw-database-grid,
+  .foodwaste-case .fw-conclusion-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .foodwaste-case .fw-process-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .foodwaste-case .fw-section-heading {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .foodwaste-case .fw-section-heading > p {
+    margin: 0;
+  }
+
+  .foodwaste-case .fw-process-note {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+}
+
+/* =========================================
+   RESPONSIVE — MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .foodwaste-case .fw-hero,
+  .foodwaste-case .fw-overview,
+  .foodwaste-case .fw-process,
+  .foodwaste-case .fw-database,
+  .foodwaste-case .fw-dashboards,
+  .foodwaste-case .fw-findings,
+  .foodwaste-case .fw-conclusion {
+    padding: 65px 6%;
+  }
+
+  .foodwaste-case .fw-hero {
+    padding-top: 35px;
+  }
+
+  .foodwaste-case .fw-back {
+    margin-bottom: 65px;
+  }
+
+  .foodwaste-case .fw-hero h1 {
+    font-size: 58px;
+    letter-spacing: -3px;
+  }
+
+  .foodwaste-case .fw-project-meta {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    margin-top: 65px;
+  }
+
+  .foodwaste-case .fw-section-label {
+    gap: 10px;
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .foodwaste-case .fw-overview h2,
+  .foodwaste-case .fw-section-heading h2,
+  .foodwaste-case .fw-database h2,
+  .foodwaste-case .fw-findings h2,
+  .foodwaste-case .fw-conclusion h2 {
+    font-size: 43px;
+    letter-spacing: -2px;
+  }
+
+  .foodwaste-case .fw-overview-grid,
+  .foodwaste-case .fw-database-grid,
+  .foodwaste-case .fw-conclusion-grid {
+    padding: 55px 0;
+  }
+
+  .foodwaste-case .fw-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 15px;
+  }
+
+  .foodwaste-case .fw-stats strong {
+    font-size: 29px;
+  }
+
+  .foodwaste-case .fw-process-grid,
+  .foodwaste-case .fw-schema-summary,
+  .foodwaste-case .fw-findings-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .foodwaste-case .fw-process-grid article {
+    min-height: 220px;
+  }
+
+  .foodwaste-case .fw-process-grid h3 {
+    margin-top: 32px;
+  }
+
+  .foodwaste-case .fw-technical-showcase {
+    margin-top: 60px;
+    padding-top: 45px;
+  }
+
+  .foodwaste-case .fw-image-showcase,
+  .foodwaste-case .fw-dashboard-card {
+    padding: 12px;
+  }
+
+  .foodwaste-case .fw-showcase-top,
+  .foodwaste-case .fw-dashboard-top {
+    font-size: 8px;
+  }
+
+  .foodwaste-case .fw-showcase-caption h3 {
+    font-size: 17px;
+  }
+
+  .foodwaste-case .fw-schema-image-wrap {
+    padding: 12px;
+  }
+
+  .foodwaste-case .fw-schema-summary article {
+    min-height: auto;
+    padding: 22px;
+  }
+
+  .foodwaste-case .fw-dashboard-info h3 {
+    font-size: 17px;
+  }
+
+  .foodwaste-case .fw-findings-grid article {
+    min-height: auto;
+  }
+
+  .foodwaste-case .fw-conclusion-bottom {
+    font-size: 8px;
+  }
+}
+
+/* HERO METADATA — MATCH CAFE SALES */
+
+.foodwaste-case .fw-project-meta {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 30px;
+  margin-top: 100px;
+  padding-top: 25px;
+  padding-bottom: 25px;
+  border-top: 1px solid #dce1d8;
+}
+
+.foodwaste-case .fw-meta-item {
+  gap: 12px;
+}
+
+.foodwaste-case .fw-meta-item > span {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.foodwaste-case .fw-meta-item strong {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+  .foodwaste-case .fw-project-meta {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .foodwaste-case .fw-project-meta {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 18px;
+    margin-top: 65px;
+    padding-top: 22px;
+  }
+
+  .foodwaste-case .fw-meta-item strong {
+    font-size: 13px;
+  }
+}

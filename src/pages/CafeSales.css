@@ -1,0 +1,827 @@
+
+/* =========================================
+   CAFE SALES — MASTER CASE STUDY DESIGN
+========================================= */
+
+.cafe-case {
+  min-height: 100vh;
+  background: var(--color-background);
+  color: var(--color-primary);
+}
+
+/* =========================================
+   SHARED SECTION LAYOUT
+========================================= */
+
+.cafe-case .case-hero,
+.cafe-case .case-overview,
+.cafe-case .case-process,
+.cafe-case .case-dashboards,
+.cafe-case .case-findings,
+.cafe-case .case-conclusion,
+.cafe-case .python-analysis-section {
+  padding: var(--section-spacing) var(--page-padding);
+}
+
+.cafe-case .case-hero,
+.cafe-case .case-process-section,
+.cafe-case .case-dashboard-section,
+.cafe-case .case-implications {
+  background-color: #F8F8F3;
+}
+
+.cafe-case .case-overview,
+.cafe-case .case-python-section,
+.cafe-case .case-findings-section,
+.cafe-case .case-conclusion-section {
+  background-color: #E9E8DC;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.cafe-case .case-hero {
+  padding-top: 45px;
+}
+
+.cafe-case .case-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0;
+  margin-bottom: 85px;
+  border: 0;
+  background: transparent;
+  color: #426257;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.cafe-case .case-hero-content {
+  max-width: 850px;
+}
+
+.cafe-case .case-eyebrow,
+.cafe-case .case-section-label,
+.cafe-case .case-meta-item > span {
+  color: var(--color-secondary);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.cafe-case .case-hero h1 {
+  margin: 25px 0;
+  font-size: clamp(65px, 9vw, 115px);
+  line-height: 0.95;
+  letter-spacing: -6px;
+}
+
+.cafe-case .case-hero h1 em,
+.cafe-case .case-overview h2 em,
+.cafe-case .case-process h2 em,
+.cafe-case .case-dashboard-heading h2 em,
+.cafe-case .case-findings h2 em,
+.cafe-case .case-conclusion-content h2 em,
+.cafe-case .python-analysis-heading h2 em,
+.cafe-case .python-showcase-heading h3 em {
+  color: var(--color-secondary);
+  font-family: var(--font-display);
+  font-weight: 400;
+}
+
+.cafe-case .case-hero-content > p {
+  max-width: 570px;
+  color: var(--color-muted);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.cafe-case .case-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 28px;
+}
+
+.cafe-case .case-tags span,
+.cafe-case .project-tools span {
+  padding: 9px 15px;
+  border-radius: 30px;
+  background: #e9eee7;
+  color: #426257;
+  font-size: 11px;
+}
+
+.cafe-case .case-project-meta {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 100px;
+  padding-top: 25px;
+  border-top: 1px solid var(--color-border);
+}
+
+.cafe-case .case-meta-item {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cafe-case .case-meta-item strong {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* =========================================
+   SECTION LABELS & HEADINGS
+========================================= */
+
+.cafe-case .case-section-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #cbd0c3;
+}
+
+.cafe-case .case-overview h2,
+.cafe-case .case-process h2,
+.cafe-case .case-dashboard-heading h2,
+.cafe-case .case-findings h2,
+.cafe-case .case-conclusion-content h2,
+.cafe-case .python-analysis-heading h2 {
+  font-size: clamp(42px, 5.5vw, 70px);
+  line-height: 1.08;
+  letter-spacing: -3px;
+}
+
+/* =========================================
+   OVERVIEW
+========================================= */
+
+.cafe-case .case-overview-grid {
+  display: grid;
+  grid-template-columns: 1fr 0.8fr;
+  gap: 10%;
+  align-items: center;
+  padding: 85px 0;
+}
+
+.cafe-case .case-overview-text p,
+.cafe-case .case-conclusion-text p {
+  margin-bottom: 20px;
+  color: #64766c;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.cafe-case .case-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  padding-top: 30px;
+  border-top: 1px solid #cbd0c3;
+}
+
+.cafe-case .case-stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cafe-case .case-stats strong {
+  font-size: clamp(30px, 4vw, 48px);
+  letter-spacing: -2px;
+}
+
+.cafe-case .case-stats span {
+  color: var(--color-muted);
+  font-size: 12px;
+}
+
+/* =========================================
+   PROCESS & IMPLICATIONS
+========================================= */
+
+.cafe-case .case-process h2,
+.cafe-case .case-findings h2 {
+  margin: 65px 0 45px;
+}
+
+.cafe-case .case-process-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.cafe-case .case-process-grid article {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 235px;
+  padding: 28px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-medium);
+  background: var(--color-surface);
+}
+
+.cafe-case .case-process-grid article > span {
+  color: var(--color-secondary);
+  font-size: 11px;
+}
+
+.cafe-case .case-process-grid h3 {
+  margin: 40px 0 12px;
+  font-size: 18px;
+}
+
+.cafe-case .case-process-grid p,
+.cafe-case .case-dashboard-info p,
+.cafe-case .case-findings-grid p {
+  color: var(--color-muted);
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+/* Business implications: three-column layout */
+
+.cafe-case .case-implications .case-process-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.cafe-case .case-implications .case-process-grid article {
+  min-height: 280px;
+  padding: 32px;
+}
+
+.cafe-case .case-implications .case-process-grid h3 {
+  margin-top: 48px;
+}
+
+/* =========================================
+   PYTHON ANALYSIS
+========================================= */
+
+.cafe-case .python-analysis-section {
+  background: var(--color-section);
+}
+
+.cafe-case .python-analysis-heading {
+  display: grid;
+  grid-template-columns: 1.1fr 0.65fr;
+  align-items: end;
+  gap: 60px;
+  margin: 75px 0 55px;
+}
+
+.cafe-case .python-analysis-heading h2 {
+  margin: 0;
+}
+
+.cafe-case .python-analysis-heading > p {
+  max-width: 440px;
+  margin: 0 0 8px auto;
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.cafe-case .python-analysis-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.cafe-case .python-analysis-grid article {
+  min-width: 0;
+  min-height: 220px;
+  padding: 30px;
+  border: 1px solid rgba(23, 61, 53, 0.1);
+  border-radius: var(--radius-medium);
+  background: white;
+}
+
+.cafe-case .python-analysis-grid article > span {
+  display: block;
+  margin-bottom: 38px;
+  color: #89968f;
+  font-size: 11px;
+  letter-spacing: 1.2px;
+}
+
+.cafe-case .python-analysis-grid h3 {
+  margin-bottom: 14px;
+  color: var(--color-primary);
+  font-size: 19px;
+}
+
+.cafe-case .python-analysis-grid p {
+  color: var(--color-muted);
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+.cafe-case .python-analysis-details {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 35px;
+  margin-top: 22px;
+  padding: 28px 32px;
+  border: 1px solid rgba(23, 61, 53, 0.09);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.cafe-case .python-analysis-details span {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--color-secondary);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.3px;
+}
+
+.cafe-case .python-analysis-details p {
+  color: #626d67;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   PYTHON SCREENSHOT SHOWCASE
+========================================= */
+
+.cafe-case .python-showcase {
+  margin-top: 85px;
+  padding-top: 65px;
+  border-top: 1px solid rgba(23, 61, 53, 0.15);
+}
+
+.cafe-case .python-showcase-heading {
+  display: grid;
+  grid-template-columns: 1fr 0.7fr;
+  gap: 50px;
+  align-items: end;
+  margin-bottom: 40px;
+}
+
+.cafe-case .python-showcase-heading h3 {
+  margin-top: 18px;
+  font-size: clamp(38px, 4.5vw, 58px);
+  line-height: 1.1;
+  letter-spacing: -2px;
+}
+
+.cafe-case .python-showcase-heading > p {
+  max-width: 420px;
+  margin: 0 0 5px auto;
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.cafe-case .python-showcase-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.cafe-case .python-showcase-card {
+  min-width: 0;
+  padding: 18px;
+  border: 1px solid rgba(23, 61, 53, 0.1);
+  border-radius: var(--radius-medium);
+  background: white;
+}
+
+.cafe-case .python-showcase-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+  color: #89968f;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.cafe-case .python-showcase-image {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 230px;
+  max-height: 390px;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #171817;
+}
+
+.cafe-case .python-showcase-image img {
+  display: block;
+  width: 100%;
+  height: 390px;
+  object-fit: contain;
+}
+
+.cafe-case .python-showcase-image > span {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  display: grid;
+  place-items: center;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  color: white;
+  background: var(--color-primary);
+}
+
+.cafe-case .python-showcase-info {
+  padding: 20px 3px 5px;
+}
+
+.cafe-case .python-showcase-info h4 {
+  margin-bottom: 9px;
+  color: var(--color-primary);
+  font-size: 18px;
+}
+
+.cafe-case .python-showcase-info p {
+  color: var(--color-muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   DASHBOARD SHOWCASE
+========================================= */
+
+.cafe-case .case-dashboards {
+  background: var(--color-section);
+}
+
+.cafe-case .case-dashboard-heading {
+  display: grid;
+  grid-template-columns: 0.8fr 0.7fr;
+  align-items: center;
+  gap: 30px;
+  margin: 65px 0 45px;
+}
+
+.cafe-case .case-dashboard-heading > p {
+  max-width: 440px;
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.cafe-case .case-dashboard-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.cafe-case .case-dashboard-card {
+  min-width: 0;
+  padding: 20px;
+  border-radius: var(--radius-medium);
+  background: white;
+}
+
+.cafe-case .case-dashboard-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 15px;
+  color: var(--color-secondary);
+  font-size: 10px;
+  letter-spacing: 1.2px;
+}
+
+.cafe-case .case-dashboard-image {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border-radius: var(--radius-small);
+  background: #f1f1e9;
+}
+
+.cafe-case .case-dashboard-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 0.4s ease;
+}
+
+.cafe-case .case-dashboard-image:hover img {
+  transform: scale(1.015);
+}
+
+.cafe-case .case-image-open {
+  position: absolute;
+  right: 15px;
+  bottom: 15px;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  color: white;
+  background: var(--color-primary);
+}
+
+.cafe-case .case-dashboard-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 25px 5px 5px;
+}
+
+.cafe-case .case-dashboard-info h3 {
+  margin-bottom: 10px;
+  font-size: 21px;
+}
+
+.cafe-case .case-dashboard-info p {
+  max-width: 650px;
+}
+
+.cafe-case .case-dashboard-arrow {
+  flex-shrink: 0;
+}
+
+/* =========================================
+   KEY FINDINGS
+========================================= */
+
+.cafe-case .case-findings-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.cafe-case .case-findings-grid article {
+  min-width: 0;
+  min-height: 300px;
+  padding: 28px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-medium);
+  background: white;
+}
+
+.cafe-case .case-findings-grid article > span {
+  color: var(--color-secondary);
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.cafe-case .finding-metric {
+  display: block;
+  margin-top: 30px;
+  color: var(--color-primary);
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 700;
+  letter-spacing: -2px;
+}
+
+.cafe-case .case-findings-grid h3 {
+  margin: 15px 0;
+  font-size: 19px;
+  line-height: 1.4;
+}
+
+/* =========================================
+   CONCLUSION
+========================================= */
+
+.cafe-case .case-conclusion {
+  background: var(--color-section);
+}
+
+.cafe-case .case-conclusion-content {
+  display: grid;
+  grid-template-columns: 1fr 0.8fr;
+  gap: 10%;
+  align-items: center;
+  padding: 85px 0;
+}
+
+.cafe-case .case-conclusion-content h2 {
+  margin-top: 22px;
+}
+
+.cafe-case .case-conclusion-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding-top: 25px;
+  border-top: 1px solid #cbd0c3;
+  color: var(--color-secondary);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.3px;
+}
+
+/* =========================================
+   RESPONSIVE — TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .cafe-case .case-overview-grid,
+  .cafe-case .case-conclusion-content {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .cafe-case .case-process-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cafe-case .case-implications .case-process-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cafe-case .case-findings-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cafe-case .python-analysis-heading,
+  .cafe-case .python-showcase-heading {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .cafe-case .python-analysis-heading > p,
+  .cafe-case .python-showcase-heading > p {
+    margin: 0;
+  }
+}
+
+/* =========================================
+   RESPONSIVE — MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .cafe-case .case-hero {
+    padding-top: 35px;
+  }
+
+  .cafe-case .case-back {
+    margin-bottom: 65px;
+  }
+
+  .cafe-case .case-hero h1 {
+    font-size: 62px;
+    letter-spacing: -3px;
+  }
+
+  .cafe-case .case-project-meta {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    margin-top: 65px;
+  }
+
+  .cafe-case .case-section-label {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .cafe-case .case-overview h2,
+  .cafe-case .case-process h2,
+  .cafe-case .case-dashboard-heading h2,
+  .cafe-case .case-findings h2,
+  .cafe-case .case-conclusion-content h2,
+  .cafe-case .python-analysis-heading h2 {
+    font-size: 43px;
+    letter-spacing: -2px;
+  }
+
+  .cafe-case .case-overview-grid,
+  .cafe-case .case-conclusion-content {
+    padding: 55px 0;
+  }
+
+  .cafe-case .case-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .cafe-case .case-stats strong {
+    font-size: 27px;
+  }
+
+  .cafe-case .case-stats span {
+    font-size: 10px;
+  }
+
+  .cafe-case .case-process-grid,
+  .cafe-case .case-implications .case-process-grid,
+  .cafe-case .case-findings-grid,
+  .cafe-case .python-analysis-grid,
+  .cafe-case .python-showcase-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cafe-case .case-process-grid article,
+  .cafe-case .case-implications .case-process-grid article {
+    min-height: 220px;
+  }
+
+  .cafe-case .case-process-grid h3 {
+    margin-top: 32px;
+  }
+
+  .cafe-case .case-dashboard-heading {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .cafe-case .case-dashboard-card {
+    padding: 12px;
+  }
+
+  .cafe-case .case-dashboard-info h3 {
+    font-size: 17px;
+  }
+
+  .cafe-case .python-analysis-details {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding: 24px;
+  }
+
+  .cafe-case .python-showcase-image img {
+    height: 320px;
+  }
+
+  .cafe-case .case-findings-grid article {
+    min-height: auto;
+  }
+
+  .cafe-case .case-conclusion-bottom {
+    font-size: 8px;
+  }
+}
+
+
+/* =========================================
+   FORCE ALTERNATING SECTION BACKGROUNDS
+========================================= */
+
+/* 1. Hero — Off White */
+.cafe-case > .case-hero {
+  background: #F8F8F3 !important;
+}
+
+/* 2. Project Overview — Sage */
+.cafe-case > .case-overview {
+  background: #E9E8DC !important;
+}
+
+/* 3. Analytical Process — Off White */
+.cafe-case > .case-process-section {
+  background: #F8F8F3 !important;
+}
+
+/* 4. Python Analysis — Sage */
+.cafe-case > .python-analysis-section {
+  background: #E9E8DC !important;
+}
+
+/* 5. Tableau Dashboard — Off White */
+.cafe-case > .case-dashboard-section {
+  background: #F8F8F3 !important;
+}
+
+/* 6. Key Findings — Sage */
+.cafe-case > .case-findings-section {
+  background: #E9E8DC !important;
+}
+
+/* 7. Business Implications — Off White */
+.cafe-case > .case-implications {
+  background: #F8F8F3 !important;
+}
+
+/* 8. Conclusion — Sage */
+.cafe-case > .case-conclusion-section {
+  background: #E9E8DC !important;
+}
+
+/* CENTER LAST PYTHON SHOWCASE CARD */
+.cafe-case .python-showcase-card:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+  width: calc((100% - 22px) / 2);
+  justify-self: center;
+}
+
+@media (max-width: 600px) {
+  .cafe-case .python-showcase-card:last-child:nth-child(odd) {
+    grid-column: auto;
+    width: 100%;
+  }
+}

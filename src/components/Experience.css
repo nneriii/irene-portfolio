@@ -1,0 +1,250 @@
+
+/* =========================================
+   EXPERIENCE SECTION
+========================================= */
+
+.experience-section {
+  padding: var(--section-spacing) var(--page-padding);
+  background: #E9E8DC;
+  color: #173D35;
+}
+
+/* SECTION LABEL */
+
+.experience-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(23, 61, 53, 0.18);
+  color: #789487;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+/* HEADING */
+
+.experience-heading {
+  display: grid;
+  grid-template-columns: 1.1fr 0.7fr;
+  align-items: end;
+  gap: 50px;
+  margin: 75px 0 55px;
+}
+
+.experience-heading h2 {
+  margin: 0;
+  color: #173D35;
+  font-size: clamp(42px, 5.5vw, 70px);
+  line-height: 1.08;
+  letter-spacing: -3px;
+}
+
+.experience-heading h2 em {
+  color: #789487;
+  font-family: var(--font-display);
+  font-weight: 400;
+}
+
+.experience-heading > p {
+  max-width: 420px;
+  margin: 0 0 8px auto;
+  color: #68776F;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* EXPERIENCE LIST */
+
+.experience-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* EXPERIENCE CARD */
+
+.experience-card {
+  min-width: 0;
+  padding: 28px 32px;
+  border: 1px solid #E0E4DC;
+  border-radius: 16px;
+  background: #FFFFFF;
+}
+
+.experience-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(23, 61, 53, 0.12);
+  color: #789487;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.experience-card-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 35px;
+  padding-top: 28px;
+}
+
+.experience-card-main {
+  min-width: 0;
+  max-width: 760px;
+}
+
+.experience-icon {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  background: #E9EEE7;
+  color: #426257;
+}
+
+.experience-card h3 {
+  margin: 0 0 8px;
+  color: #173D35;
+  font-size: clamp(22px, 3vw, 30px);
+  line-height: 1.3;
+}
+
+.experience-card h4 {
+  margin: 0 0 17px;
+  color: #789487;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.experience-card-main > p {
+  max-width: 700px;
+  margin: 0;
+  color: #68776F;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* TECHNOLOGY TAGS */
+
+.experience-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 22px;
+}
+
+.experience-tags span {
+  padding: 8px 13px;
+  border: 1px solid rgba(23, 61, 53, 0.12);
+  border-radius: 30px;
+  background: #E9EEE7;
+  color: #426257;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+/* EXPERIENCE LINK */
+
+.experience-link {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 17px;
+  border: 1px solid #173D35;
+  border-radius: 15px;
+  background: #173D35;
+  color: #F8F8F3;
+  font-size: 11px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.experience-link:hover {
+  gap: 15px;
+  background: transparent;
+  color: #173D35;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .experience-heading {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .experience-heading > p {
+    margin: 0;
+  }
+
+  .experience-card-content {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 25px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .experience-section {
+    padding: 75px 6%;
+  }
+
+  .experience-label {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .experience-heading {
+    margin: 50px 0 35px;
+  }
+
+  .experience-heading h2 {
+    font-size: 43px;
+    letter-spacing: -2px;
+  }
+
+  .experience-heading > p {
+    font-size: 12px;
+  }
+
+  .experience-card {
+    padding: 22px 20px;
+    border-radius: 13px;
+  }
+
+  .experience-card-top {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 9px;
+    font-size: 9px;
+  }
+
+  .experience-card-content {
+    padding-top: 23px;
+  }
+
+  .experience-card h3 {
+    font-size: 22px;
+  }
+
+  .experience-card-main > p {
+    font-size: 12px;
+  }
+
+  .experience-tags span {
+    font-size: 9px;
+  }
+}

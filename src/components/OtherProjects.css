@@ -1,0 +1,239 @@
+
+.other-projects {
+  padding: 110px 7% 100px;
+  background: #F8F8F3;
+  color: #173D35;
+}
+
+.other-projects-topline {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(23, 61, 53, 0.18);
+  color: #789487;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+}
+
+.other-projects-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 40px;
+  padding: 75px 0 55px;
+}
+
+.other-projects-eyebrow {
+  color: #789487;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.other-projects-heading h2 {
+  margin: 18px 0 0;
+  font-size: clamp(45px, 5.5vw, 72px);
+  line-height: 1.05;
+  letter-spacing: -3px;
+}
+
+.other-projects-heading h2 span {
+  color: #789487;
+}
+
+.other-projects-heading > p {
+  max-width: 350px;
+  margin: 0 0 8px;
+  color: #68776F;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.other-projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.other-project-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid rgba(23, 61, 53, 0.12);
+  border-radius: 18px;
+  background: #F8F8F3;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.other-project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(23, 61, 53, 0.08);
+}
+
+.other-project-image {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #f1f2ec;
+}
+
+.other-project-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.3s ease;
+}
+
+/* MR.COFFEE */
+.other-project-image img.cover {
+  object-fit: cover;
+  object-position: center;
+}
+
+/* FindMe */
+.other-project-image img.findme-image {
+  object-fit: contain;
+  object-position: center;
+  background: #a4d7e1;
+}
+
+/* FoodCycle */
+.other-project-image img.foodcycle-image {
+  object-fit: contain;
+  object-position: center;
+  background: #f8f8f3;
+}
+
+.other-project-card:hover .other-project-image img {
+  transform: scale(1.02);
+}
+
+.other-project-image > span {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  z-index: 2;
+  color: #426257;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.other-project-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 25px;
+}
+
+.other-project-category {
+  color: #789487;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.other-project-content h3 {
+  margin: 15px 0 12px;
+  color: #173D35;
+  font-size: 21px;
+  line-height: 1.35;
+}
+
+.other-project-content > p {
+  color: #718078;
+  font-size: 12px;
+  line-height: 1.85;
+}
+
+.other-project-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: auto;
+  padding-top: 20px;
+}
+
+.other-project-tools span {
+  padding: 7px 10px;
+  border-radius: 30px;
+  background: #E9EEE7;
+  color: #426257;
+  font-size: 10px;
+}
+
+.other-project-link {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 9px;
+  margin-top: 25px;
+  padding-bottom: 7px;
+  border-bottom: 1px solid #789487;
+  color: #173D35;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.other-project-link:hover {
+  color: #789487;
+  gap: 14px;
+}
+
+.other-projects-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 35px;
+  color: #789487;
+  font-size: 9px;
+  letter-spacing: 1.3px;
+}
+
+@media (max-width: 1000px) {
+  .other-projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .other-projects {
+    padding: 65px 6%;
+  }
+
+  .other-projects-topline {
+    font-size: 8px;
+  }
+
+  .other-projects-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+    padding: 55px 0 35px;
+  }
+
+  .other-projects-heading h2 {
+    font-size: 43px;
+    letter-spacing: -2px;
+  }
+
+  .other-projects-heading > p {
+    font-size: 12px;
+  }
+
+  .other-projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .other-project-content {
+    padding: 23px;
+  }
+
+  .other-projects-footer {
+    font-size: 8px;
+  }
+}

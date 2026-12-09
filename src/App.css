@@ -1,0 +1,97 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap');
+
+:root {
+  /* Color palette */
+  --color-primary: #173d35;
+  --color-secondary: #789487;
+  --color-accent: #a9c7b5;
+
+  --color-background: #f8f8f3;
+  --color-surface: #ffffff;
+  --color-section: #e9e8dc;
+
+  --color-text: #173d35;
+  --color-muted: #718078;
+  --color-border: #dfe4dc;
+
+  /* Typography */
+  --font-main: 'DM Sans', sans-serif;
+  --font-display: 'Playfair Display', Georgia, serif;
+
+  /* Layout */
+  --page-width: 1440px;
+  --page-padding: 7%;
+  --section-spacing: 110px;
+  --content-gap: 40px;
+
+  /* Components */
+  --radius-small: 10px;
+  --radius-medium: 18px;
+  --radius-large: 24px;
+
+  --shadow-card: 0 15px 35px rgba(23, 61, 53, 0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  font-family: var(--font-main);
+  background: var(--color-background);
+  color: var(--color-text);
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+}
+
+::selection {
+  background: var(--color-secondary);
+  color: white;
+}
+
+/* Responsive layout variables */
+@media (max-width: 900px) {
+  :root {
+    --page-padding: 6%;
+    --section-spacing: 80px;
+    --content-gap: 28px;
+  }
+}
+
+@media (max-width: 600px) {
+  :root {
+    --page-padding: 6%;
+    --section-spacing: 65px;
+    --content-gap: 22px;
+  }
+}
+
+section[id] {
+  scroll-margin-top: 85px;
+}
